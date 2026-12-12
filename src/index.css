@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #1f2a37;
+  --color-paper: #f7f6f2;
+  --color-teal: #1f7a70;
+}
+
+body {
+  @apply bg-paper text-ink antialiased;
+}
